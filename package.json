@@ -31,9 +31,9 @@
   },
   "devDependencies": {
     "@sprout/schema": "workspace:*",
-    "tsx": "^4.23.15",
-    "typescript": "^5.9.0",
-    "fflate": "^0.8.3",
-    "@types/node": "^22.0.0"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "fflate": "^0.8.4",
+    "@types/node": "^26.6.12"
   }
 }
